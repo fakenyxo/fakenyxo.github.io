@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b14">
+  <meta name="description" content="Privacy practices for Nyxo AI.">
+  <title>Privacy Policy — Nyxo AI</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header"><nav class="nav wrap" aria-label="Main navigation">
+    <a class="brand" href="../"><span class="brand-mark">N</span><span>Nyxo AI</span></a>
+    <div class="nav-links"><a href="../">Home</a><a href="../errors/">Error codes</a><a href="../privacy/" aria-current="page">Privacy</a><a href="../terms/">Terms</a><a class="nav-cta" href="#" aria-disabled="true" title="Invite link not configured yet">Invite link pending</a></div>
+  </nav></header>
+  <main class="page wrap">
+    <span class="eyebrow">Plain-language policy</span>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Effective December 13, 2026</p>
+    <article class="prose">
+      <p>This policy explains what the Nyxo AI bot and its companion website process. The bot is operated by the person or organization that runs its server. It is not operated by Discord, OpenAI, Anthropic, Google, Moonshot AI, or OpenRouter.</p>
+
+      <h2>Information the bot processes</h2>
+      <ul>
+        <li><strong>Discord account and interaction data:</strong> your Discord user ID, the commands and button selections you send, and the server, channel, or thread needed to respond and keep your account separate from other members.</li>
+        <li><strong>Credentials and provider settings:</strong> API keys or OAuth tokens you choose to connect, provider/model names, masked account labels, expiry information, active model preferences, and custom instructions.</li>
+        <li><strong>Conversation memory:</strong> messages and AI replies are saved per Discord member and channel/thread to provide context on later requests. The bot keeps the most recent configured number of messages for each member and channel (20 by default). Use <code>/clear</code> to clear that memory for the current channel.</li>
+        <li><strong>Operational diagnostics:</strong> the bot may log timestamps, provider/model names, HTTP status codes, error codes, short provider error details, and Discord IDs for account connection events. It does not intentionally log API keys or full prompts.</li>
+      </ul>
+
+      <h2>How credentials are protected</h2>
+      <p>API keys and OAuth token payloads are encrypted with AES-256-GCM before they are stored in the bot’s SQLite database. The database and encryption key are held on the bot operator’s server. Conversation history, preferences, and account metadata are stored in that database but are not encrypted by the credential-encryption layer. The operator is responsible for securing the server, backups, and database files.</p>
+      <p>Use the private login modal to submit keys. Do not post API keys in a Discord channel. You can remove saved credentials with the <strong>Remove Saved Key / Account</strong> option in <code>/login</code> or with <code>/logout</code>. Removing credentials does not automatically clear conversation history; use <code>/clear</code> in each channel or contact the operator for a broader deletion request.</p>
+
+      <h2>How information is shared</h2>
+      <ul>
+        <li><strong>Discord:</strong> the bot runs through Discord’s platform and receives the interactions and message events needed to provide its features. Discord’s own privacy terms apply to Discord account and server data.</li>
+        <li><strong>Your selected AI provider:</strong> prompts, relevant saved conversation context, custom instructions, model selection, and the connected credential are sent to the provider you choose so it can generate a response. That provider handles the request under its own terms and privacy policy. The bot does not use one member’s key for another member.</li>
+        <li><strong>Web search and page fetching:</strong> if the AI uses its web tools, the search query is sent to DuckDuckGo, and a requested public URL is fetched by the bot server. Those services may receive the query or request metadata.</li>
+        <li><strong>Hosting and network services:</strong> the operator’s server provider may process connection metadata under its own terms.</li>
+      </ul>
+      <p>The companion website has no analytics scripts, advertising, or project-set tracking cookies. The server hosting the site may keep ordinary access logs.</p>
+
+      <h2>Retention and deletion</h2>
+      <p>Saved credentials remain until you remove them or the operator deletes them. Conversation history is limited by count, not a fixed number of days, and remains until it is trimmed by newer messages or cleared. Preferences and custom instructions remain until changed or removed by the operator. Temporary OAuth login sessions expire after 30 minutes; a completed login page may be retained for up to 15 minutes to handle browser retries.</p>
+      <p>For access, correction, or deletion requests, contact the operator at Contact the Discord server administrator who invited the bot and ask them to reach its operator.. The operator may need your Discord user ID or provider name to find the relevant record. The bot does not sell personal information or use it for targeted advertising.</p>
+
+      <h2>Children</h2>
+      <p>The bot is intended for people who are permitted to use Discord and the AI provider they connect. Do not use the bot if you are not old enough under the applicable service terms in your location.</p>
+
+      <h2>Changes and contact</h2>
+      <p>This policy may change as the bot’s features or data handling change. The current version will be available at this page. Questions or privacy requests: Contact the Discord server administrator who invited the bot and ask them to reach its operator..</p>
+    </article>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-row"><span>Nyxo AI · Effective December 13, 2026</span><div class="footer-links"><a href="../">Home</a><a href="../terms/">Terms of Service</a><a href="../errors/">Error codes</a></div></div></footer>
+</body>
+</html>
