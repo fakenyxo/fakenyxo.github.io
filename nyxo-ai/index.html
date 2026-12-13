@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b14">
+  <meta name="description" content="A Discord AI bot where each member connects their own AI account or API key.">
+  <title>Nyxo AI — Your AI, your account</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="./" aria-label="Nyxo AI home"><span class="brand-mark">N</span><span>Nyxo AI</span></a>
+      <div class="nav-links">
+        <a href="#how-it-works">How it works</a>
+        <a href="./errors/">Error codes</a>
+        <a href="./privacy/">Privacy</a>
+        <a href="./terms/">Terms</a>
+        <a class="nav-cta" href="#" aria-disabled="true" title="Invite link not configured yet">Invite link pending</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <span class="eyebrow">Bring your own AI</span>
+      <h1>Your AI.<br><span>Your account.</span><br>Your Discord.</h1>
+      <p class="lead">A personal AI agent for your Discord server. Each member connects their own AI account or API key and chooses which provider to use.</p>
+      <div class="actions">
+        <a class="button button-primary" href="#" aria-disabled="true" title="Invite link not configured yet">Invite link pending <span aria-hidden="true">↗</span></a>
+        <a class="button" href="#how-it-works">See how it works</a>
+      </div>
+      
+      <p class="hero-note">Uses the AI provider account or API key you connect. Provider usage may be billed by that provider.</p>
+    </section>
+
+    <section class="section" id="how-it-works">
+      <div class="wrap">
+        <div class="section-heading">
+          <span class="eyebrow">Simple setup</span>
+          <h2>Ready in three steps.</h2>
+          <p>Connect your account privately, then chat in a channel or a dedicated thread.</p>
+        </div>
+        <div class="grid">
+          <article class="card"><span class="card-number">01</span><h3>Add the bot</h3><p>Invite the bot to a server and grant the Discord permissions it requests.</p></article>
+          <article class="card"><span class="card-number">02</span><h3>Connect your provider</h3><p>Run <code>/login</code> and choose ChatGPT, OpenRouter, or Sign in with API for OpenAI, Anthropic, Gemini, Kimi, or a custom endpoint.</p></article>
+          <article class="card"><span class="card-number">03</span><h3>Start a conversation</h3><p>Use <code>/ask</code>, mention the bot, or create a dedicated conversation with <code>/thread</code>.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap trust-panel">
+        <div><span class="eyebrow">Your credentials</span><h3>Connected per Discord member</h3><p>The bot stores each member’s credentials separately. API keys and OAuth tokens are encrypted in the local database. Use the remove option in <code>/login</code> or <code>/logout</code> to disconnect.</p></div>
+        <div><span class="eyebrow">Know what is sent</span><h3>Your provider receives your request</h3><p>Prompts and conversation context are sent to the provider you selected so it can answer. Review the <a href="./privacy/">Privacy Policy</a> and that provider’s own terms before connecting an account.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <span>Nyxo AI · Independent community software; not affiliated with Discord or AI providers.</span>
+      <div class="footer-links"><a href="./privacy/">Privacy Policy</a><a href="./terms/">Terms of Service</a><a href="./errors/">Error codes</a><span>Contact: Contact the Discord server administrator who invited the bot and ask them to reach its operator.</span></div>
+    </div>
+  </footer>
+</body>
+</html>
