@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects &amp; HVAC Tools · Mohd Kaif Khan</title>
+<meta name="description" content="HVAC engineering projects and browser-based CAD tools developed by Mohd Kaif Khan, including Nyxo Room &amp; Envelope.">
+<link rel="stylesheet" href="/services.css?v=20261216-2">
+<script src="/script.js?v=20261216-2" defer></script>
+<link rel="icon" href="/favicon.svg?v=20261109-5" type="image/svg+xml">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="/" aria-label="Mohd Kaif Khan home"><img src="/logo.svg?v=20261109-5" alt=""><span class="brand-name">Mohd Kaif Khan</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+    <nav aria-label="Main navigation">
+      <ul class="nav-links" id="primary-navigation">
+        <li><a href="/">Home</a></li>
+        <li><a href="/resume/">Resume</a></li>
+        <li><a href="/projects/" aria-current="page">Projects &amp; Tools</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="nav-book" href="https://fakenyxo.github.io/hvac.tool/" target="_blank" rel="noopener">HVAC Tool ↗</a>
+    </div>
+  </div>
+</header>
+
+<main class="page-main">
+  <div class="page-header">
+    <div>
+      <div class="eyebrow">Portfolio Showcase</div>
+      <h1>HVAC Tools &amp; Selected Projects</h1>
+      <p class="lead">Browser-based HVAC CAD utilities I developed alongside building-services design experience across healthcare, hospitality, transit, and commercial projects.</p>
+    </div>
+  </div>
+
+  <section style="margin-bottom:48px">
+    <div class="tool-showcase">
+      <div>
+        <div class="tool-badge">Developed Software · Live Showcase</div>
+        <h2>Nyxo • Room &amp; Envelope</h2>
+        <p>
+          An interactive HVAC CAD takeoff tool built for reading 2D DWG, ASCII DXF, and saved JSON floor plans directly in the browser without uploading drawings to any server. Trace AC rooms by clicking, toggle original CAD notes, search rooms, export CSV schedules, and launch the Envelope DXF workflow.
+        </p>
+        <ul class="tool-tags">
+          <li>2D DWG &amp; ASCII DXF</li>
+          <li>Zero-upload local processing</li>
+          <li>Click-to-trace AC zones</li>
+          <li>CSV &amp; JSON export</li>
+          <li>Marked DXF Envelope tool</li>
+        </ul>
+        <div class="tool-actions">
+          <a class="button" href="https://fakenyxo.github.io/hvac.tool/" target="_blank" rel="noopener">Launch Nyxo • Room &amp; Envelope ↗</a>
+          <a class="button secondary" href="https://fakenyxo.github.io/hvac.tool/Envelop/index.html" target="_blank" rel="noopener">Open Envelope Tool ↗</a>
+        </div>
+      </div>
+      <div class="tool-preview" aria-hidden="true">
+        <div class="tool-preview-bar">
+          <strong>hvac.tool</strong>
+          <span>HVAC CAD Takeoff</span>
+        </div>
+        <div class="tool-preview-body">
+          <div class="tool-preview-grid">
+            <div class="tool-stat"><small>Step 1</small><b>Load .DWG / .DXF</b></div>
+            <div class="tool-stat"><small>Step 2</small><b>Select AC Rooms</b></div>
+            <div class="tool-stat"><small>Step 3</small><b>Export CSV / JSON</b></div>
+            <div class="tool-stat"><small>Step 4</small><b>Envelope DXF</b></div>
+          </div>
+          <div class="tool-preview-foot">
+            Live at https://fakenyxo.github.io/hvac.tool/
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head" style="margin-bottom:24px">
+      <p class="eyebrow">Project Experience</p>
+      <h2>Buildings &amp; Infrastructure Worked On</h2>
+      <p>Filter projects by sector to see the range of hospitals, heritage hotels, transit stations, offices, and residential developments.</p>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="Filter projects by sector">
+      <button type="button" class="filter-btn active" data-filter="all">All Sectors</button>
+      <button type="button" class="filter-btn" data-filter="healthcare">Healthcare</button>
+      <button type="button" class="filter-btn" data-filter="hospitality">Hospitality</button>
+      <button type="button" class="filter-btn" data-filter="commercial">Commercial &amp; Transit</button>
+      <button type="button" class="filter-btn" data-filter="residential">Residential &amp; Institutional</button>
+    </div>
+
+    <div class="project-grid" id="projectGrid">
+      <article class="project-card" data-sector="healthcare">
+        <div class="project-thumb">
+          <img src="/images/service-load-calculations.jpg" alt="Chiller plant and cooling towers for large hospital HVAC systems" loading="lazy" width="1200" height="802">
+        </div>
+        <div class="project-body">
+          <div class="project-meta">Healthcare · AEON &amp; DEC</div>
+          <h3>Multi-Specialty Hospital Campuses</h3>
+          <p>Pressurization, smoke exhaust, heat load &amp; ventilation calculations, BOQs, material take-offs, and manufacturer technical selections.</p>
+          <ul class="chip-list">
+            <li>MAX Hospitals (Smart GK, Lucknow, Pitampura, Noida)</li>
+            <li>Medanta Hospitals (Guwahati, GK)</li>
+            <li>Manipal Hospitals (Noida, Gurugram)</li>
+            <li>Manav Raksha Hospital, Faridabad</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project-card" data-sector="hospitality">
+        <div class="project-thumb">
+          <img src="/images/service-hvac-design.jpg" alt="Commercial building rooftop HVAC installation" loading="lazy" width="1200" height="960">
+        </div>
+        <div class="project-body">
+          <div class="project-meta">Hospitality &amp; Heritage · DEC &amp; AEON</div>
+          <h3>Luxury &amp; Heritage Hospitality</h3>
+          <p>HVAC system schemes, high-side/low-side schematics, SLDs, MEP coordination, BOQs, and equipment sizing for flagship hotel properties.</p>
+          <ul class="chip-list">
+            <li>Taj Mahal, New Delhi</li>
+            <li>Taj Lake Palace, Udaipur</li>
+            <li>Taj View, Agra</li>
+            <li>Bombay Kothi, Shivpuri</li>
+            <li>Leela Agar</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project-card" data-sector="commercial">
+        <div class="project-thumb">
+          <img src="/images/service-ventilation-ducts.jpg" alt="Ventilation duct and ceiling diffuser installation" loading="lazy" width="1200" height="800">
+        </div>
+        <div class="project-body">
+          <div class="project-meta">Transit &amp; Public · AEON &amp; DEC</div>
+          <h3>Metro, Rail &amp; Public Venues</h3>
+          <p>Smoke exhaust, pressurization, carpark &amp; general exhaust calculations, tender drawings, and coordinated HVAC layouts for high-occupancy spaces.</p>
+          <ul class="chip-list">
+            <li>New Delhi Railway Station</li>
+            <li>UPMRC Metro Bhawan, Lucknow</li>
+            <li>SGRR Auditorium, Dehradun</li>
+            <li>Exhibition Centre, Saudi Arabia</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project-card" data-sector="commercial">
+        <div class="project-thumb">
+          <img src="/images/service-standards-documentation.jpg" alt="Mechanical drawings and floor plans on a desk" loading="lazy" width="1200" height="675">
+        </div>
+        <div class="project-body">
+          <div class="project-meta">Commercial &amp; IT Parks · DEC &amp; Freelance</div>
+          <h3>Corporate Towers &amp; IT Campuses</h3>
+          <p>Heat load calculations, ducting &amp; piping layouts, SLDs, BOQs, and MEP-coordinated drawings for modern commercial developments.</p>
+          <ul class="chip-list">
+            <li>Anthurium, Noida</li>
+            <li>Master Capital Avenue, Noida</li>
+            <li>Dr. IT Park, Noida</li>
+            <li>Keller Office Extension, WTT Tower, Noida</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project-card" data-sector="residential">
+        <div class="project-thumb">
+          <img src="/images/service-tender-vendor.jpg" alt="Engineers reviewing building plans and specifications" loading="lazy" width="1200" height="800">
+        </div>
+        <div class="project-body">
+          <div class="project-meta">Residential &amp; Institutional · AEON, DEC &amp; Freelance</div>
+          <h3>Residential Developments, Villas &amp; Schools</h3>
+          <p>Heat load calculations, ducting/piping/smoke layouts, BOQ preparation, and vendor selection across domestic and international projects.</p>
+          <ul class="chip-list">
+            <li>Adani Realties (ACC Thane, Mumbai)</li>
+            <li>Adani Realties (Adani, Bhatpara)</li>
+            <li>Signature, Greater Noida</li>
+            <li>Laheq Villa, Saudi Arabia</li>
+            <li>Pre Primary School, Kuwait</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a class="footer-logo" href="/" aria-label="Mohd Kaif Khan home"><img src="/logo.svg?v=20261109-5" alt=""><span>Mohd Kaif Khan</span></a>
+        <p>HVAC Design Engineer based in New Delhi, India — specializing in HVAC system design, heat load &amp; ventilation calculations, SLDs, BOQs, and browser-based CAD tools.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Portfolio</h3>
+        <a href="/">Home</a>
+        <a href="/resume/">Resume / CV</a>
+        <a href="/projects/">Projects &amp; Tools</a>
+        <a href="/about/">About</a>
+      </div>
+      <div class="footer-col">
+        <h3>Tools Built</h3>
+        <a href="https://fakenyxo.github.io/hvac.tool/" target="_blank" rel="noopener">Nyxo • Room &amp; Envelope ↗</a>
+        <a href="https://fakenyxo.github.io/hvac.tool/Envelop/index.html" target="_blank" rel="noopener">Envelope DXF Tool ↗</a>
+      </div>
+      <div class="footer-col">
+        <h3>Connect</h3>
+        <a href="/contact/">Contact Page</a>
+        <a href="mailto:mohdkaifkhan.w@gmail.com">mohdkaifkhan.w@gmail.com</a>
+        <a href="https://www.linkedin.com/in/mohdkaifkhan" target="_blank" rel="noopener">LinkedIn · mohdkaifkhan</a>
+        <a href="https://wa.me/918126690277" target="_blank" rel="noopener">+91 81266 90277 (WhatsApp)</a>
+        <p>New Delhi, Delhi - 110025</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Mohd Kaif Khan. All rights reserved.</span>
+      <span>HVAC Design Engineer · Portfolio &amp; Resume</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const buttons = document.querySelectorAll('.filter-btn');
+  const cards = document.querySelectorAll('.project-card');
+  buttons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const filter = btn.dataset.filter;
+      buttons.forEach((b) => b.classList.toggle('active', b === btn));
+      cards.forEach((card) => {
+        card.classList.toggle('hidden', filter !== 'all' && card.dataset.sector !== filter);
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
